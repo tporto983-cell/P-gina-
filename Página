@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sobre o atendimento</title>
+
+<style>
+
+body{
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial;
+background:#f2f2f2;
+margin:0;
+padding:40px 20px;
+text-align:center;
+color:#111;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+}
+
+.profile{
+width:110px;
+height:110px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+h1{
+margin:5px 0;
+}
+
+.subtitle{
+color:#555;
+margin-bottom:25px;
+}
+
+.button{
+display:block;
+background:white;
+padding:16px;
+border-radius:14px;
+margin:12px 0;
+text-decoration:none;
+color:#111;
+font-weight:600;
+box-shadow:0 3px 10px rgba(0,0,0,0.06);
+}
+
+.content{
+display:none;
+background:white;
+padding:20px;
+border-radius:14px;
+margin-top:10px;
+text-align:left;
+box-shadow:0 3px 10px rgba(0,0,0,0.06);
+}
+
+</style>
+
+<script>
+
+function toggle(id){
+
+let section = document.getElementById(id)
+
+if(section.style.display === "block"){
+section.style.display = "none"
+}else{
+section.style.display = "block"
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="SUA-FOTO.jpg" class="profile">
+
+<h1>@tamaraporto</h1>
+<div class="subtitle">Especialista em corte ✂️</div>
+
+<div class="button" onclick="toggle('cortes')">
+Cortes
+</div>
+
+<div id="cortes" class="content">
+
+<p>
+Cada corte é realizado de forma personalizada, considerando o comprimento do cabelo, o tempo dedicado ao atendimento e as técnicas utilizadas para criar estrutura, movimento e um bom caimento.
+</p>
+
+<p>
+Também é levada em conta a frequência de manutenção: cabelos curtos e cortes masculinos normalmente precisam de ajustes mais frequentes, enquanto cabelos longos costumam ter intervalos maiores entre os cortes.
+</p>
+
+<strong>Valores</strong>
+
+<ul>
+<li>Corte feminino curto (acima dos ombros): R$150</li>
+<li>Corte feminino longo (abaixo dos ombros): R$180</li>
+<li>Corte masculino: R$130</li>
+</ul>
+
+</div>
+
+<div class="button" onclick="toggle('tratamento')">
+Tratamento Capilar
+</div>
+
+<div id="tratamento" class="content">
+
+<p>
+Tratamento realizado com produtos profissionais Schwarzkopf, indicado para hidratação, nutrição e recuperação da fibra capilar, devolvendo maciez, brilho e saúde aos fios.
+</p>
+
+<p>
+O tratamento também pode ser combinado com o corte, aproveitando o mesmo atendimento para cuidar da saúde do cabelo e renovar o visual.
+</p>
+
+<strong>Valores</strong>
+
+<ul>
+<li>Tratamento capilar: R$150</li>
+<li>Combo corte feminino curto + tratamento: R$210</li>
+<li>Combo corte feminino longo + tratamento: R$240</li>
+</ul>
+
+</div>
+
+<div class="button" onclick="toggle('escova')">
+Escova Orgânica
+</div>
+
+<div id="escova" class="content">
+
+<p>
+A escova orgânica é personalizada de acordo com o resultado desejado. Pode ser realizada para deixar o cabelo mais liso ou apenas reduzir o volume e o frizz, mantendo o movimento natural dos fios.
+</p>
+
+<p>
+O valor varia conforme comprimento, volume e quantidade de cabelo.
+</p>
+
+<p>
+A duração do efeito geralmente é de no mínimo 3 meses ou mais, dependendo dos cuidados e da rotina do cabelo.
+</p>
+
+<strong>Valor</strong>
+
+<ul>
+<li>Entre R$180 e R$380</li>
+</ul>
+
+</div>
+
+</div>
+
+</body>
+</html>
